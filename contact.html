@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>M's Glowbar | Contact</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Custom Style -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar navbar-expand-lg fixed-top">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="index.html">M's Glowbar</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="about.html">About</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="services.html">Services</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="gallery.html">Gallery</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" href="contact.html">Contact</a>
+                        </li>
+                    </ul>
+                    <button id="themeToggle" class="theme-toggle" aria-label="Toggle Theme">
+                        <span class="icon-moon">Night</span>
+                        <span class="icon-sun">Day</span>
+                    </button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-hero">
+            <span class="section-label">Get In Touch</span>
+            <h1>Contact Us</h1>
+            <div class="divider"></div>
+        </section>
+
+        <section style="max-width: 700px; margin: auto; padding: 72px 40px;">
+            <div class="contact-info" style="text-align: center; margin-bottom: 40px;">
+                <h2 style="font-family: 'Cormorant Garamond', serif; font-size: 28px; margin-bottom: 16px;">Reach Us</h2>
+                <p><a href="tel:+26776711829">+267 76 711 829</a></p>
+                <p><a href="mailto:msglowbar@gmail.com">msglowbar@gmail.com</a></p>
+                <p>Tsholofelo Community, Broadhurst, Gaborone · By appointment only</p>
+                <div class="divider" style="margin: 32px auto;"></div>
+            </div>
+
+            <form id="contactForm" novalidate>
+                <h3 style="font-family: 'Cormorant Garamond', serif; font-size: 26px; text-align: center; margin-bottom: 28px;">Send a Message</h3>
+                
+                <div class="form-group">
+                    <input type="text" id="fullName" name="fullName" placeholder="Your full name" required>
+                    <span class="error-msg" id="nameError"></span>
+                </div>
+
+                <div class="form-group">
+                    <input type="email" id="email" name="email" placeholder="Your email address" required>
+                    <span class="error-msg" id="emailError"></span>
+                </div>
+
+                <div class="form-group">
+                    <input type="tel" id="phone" name="phone" placeholder="Your phone number" required>
+                    <span class="error-msg" id="phoneError"></span>
+                </div>
+
+                <div class="form-group">
+                    <select id="service" name="service" required>
+                        <option value="" disabled selected>— Select a Service —</option>
+                        <option value="lash-extensions">Lash Extensions</option>
+                        <option value="lash-lift-tint">Lash Lift & Tint</option>
+                        <option value="gel-manicure">Gel Manicure</option>
+                        <option value="polygel-nails">Polygel Nails</option>
+                        <option value="acrylic-nails">Acrylic Nails</option>
+                        <option value="nail-art">Nail Art</option>
+                        <option value="pedicure">Pedicure</option>
+                        <option value="other">Other</option>
+                    </select>
+                    <span class="error-msg" id="serviceError"></span>
+                </div>
+
+                <div class="form-group">
+                    <textarea id="message" name="message" rows="4" placeholder="Tell us what you need or ask us anything..." required></textarea>
+                    <span class="error-msg" id="messageError"></span>
+                </div>
+
+                <button type="submit" class="btn-gold" style="width: 100%; margin-top: 8px;">Send Message</button>
+                
+                <div id="formSuccess" class="form-success">
+                    Thank you for reaching out! We will be in touch within 24 hours.
+                </div>
+            </form>
+
+            <p style="text-align: center; font-size: 13px; color: #aaa; margin-top: 16px;">
+                We typically respond within 24 hours.
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 M's Glowbar · All Rights Reserved · Tsholofelo Community, Gaborone</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom Script -->
+    <script src="script.js"></script>
+</body>
+</html>

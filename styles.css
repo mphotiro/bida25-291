@@ -1,0 +1,442 @@
+/* 
+    M's Glowbar - Main Stylesheet
+*/
+
+/* 1. Reset & Root Variables */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --pink: #f2c4ce;
+    --beige: #f7f0e6;
+    --white: #ffffff;
+    --gold: #c9a96e;
+    --dark: #2c2c2c;
+    --muted: #7a7a7a;
+    --font-heading: "Georgia", "Times New Roman", serif;
+    --font-body: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    --nav-height: 64px;
+    --nav-height-scrolled: 52px;
+}
+
+[data-theme="dark"] {
+    --beige: #0f1012;
+    --white: #1a1b1e;
+    --dark: #f0f1f4;
+    --muted: #9499a1;
+    --pink: #2d2427;
+    --gold: #dfc18d;
+}
+
+/* 2. Typography */
+/* No external font links for academic integrity - Using high-quality system fonts */
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--beige);
+    font-family: var(--font-body);
+    color: var(--dark);
+    font-size: 16px;
+    line-height: 1.7;
+    padding-top: var(--nav-height); /* Default padding for fixed navbar */
+}
+
+h1, h2, h3, h4, .logo {
+    font-family: var(--font-heading);
+    font-weight: 400;
+}
+
+/* 3. Layout Components */
+.section {
+    padding: 80px 40px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.section-label {
+    font-family: var(--font-body);
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    color: var(--gold);
+    text-align: center;
+    display: block;
+    margin-bottom: 8px;
+}
+
+.section-heading {
+    font-family: var(--font-heading);
+    font-size: 32px;
+    text-align: center;
+    margin-bottom: 32px;
+}
+
+.divider {
+    width: 60px;
+    height: 1px;
+    background: var(--gold);
+    margin: 16px auto;
+}
+
+/* 4. Navbar */
+.navbar {
+    background-color: var(--white) !important;
+    height: var(--nav-height);
+    padding: 0 40px !important;
+    border-bottom: 1px solid var(--pink);
+    transition: all 0.3s ease;
+    z-index: 999;
+}
+
+.navbar-scrolled {
+    height: var(--nav-height-scrolled) !important;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+}
+
+.navbar-brand {
+    font-family: var(--font-heading);
+    font-size: 22px;
+    color: var(--gold) !important;
+    letter-spacing: 2px;
+    text-decoration: none;
+}
+
+.nav-link {
+    font-family: var(--font-body);
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    color: var(--dark) !important;
+    margin-left: 28px;
+    transition: color 0.3s;
+}
+
+.nav-link:hover, .nav-link.active {
+    color: var(--gold) !important;
+}
+
+/* 5. Buttons */
+.btn-gold {
+    padding: 12px 32px;
+    border: 1px solid var(--gold);
+    background: transparent;
+    color: var(--dark);
+    font-family: var(--font-body);
+    font-size: 11px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    text-decoration: none;
+    display: inline-block;
+    margin-top: 24px;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.btn-gold:hover {
+    background: var(--gold);
+    color: var(--white);
+}
+
+/* 6. Hero Sections */
+#hero {
+    min-height: 400px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background: var(--white);
+    padding: 40px;
+}
+
+#hero h1 {
+    font-size: 56px;
+    line-height: 1.1;
+    margin-bottom: 12px;
+}
+
+#hero .hero-label {
+    font-size: 12px;
+    letter-spacing: 3px;
+    color: var(--gold);
+    text-transform: uppercase;
+    font-family: var(--font-body);
+    margin-bottom: 8px;
+}
+
+#hero p {
+    max-width: 460px;
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.hero-subtext {
+    font-style: italic;
+    color: var(--muted);
+    font-size: 15px;
+    margin-bottom: 8px;
+}
+
+.page-hero {
+    height: 280px;
+    background: var(--white);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    border-bottom: 1px solid var(--pink);
+}
+
+.page-hero h1 {
+    font-size: 48px;
+}
+
+/* 7. Feature Cards & Services */
+.card-feature {
+    background: var(--white);
+    border: 1px solid var(--pink);
+    padding: 24px;
+    border-top: 3px solid var(--gold);
+    text-align: center;
+    height: 100%;
+}
+
+.card-feature h3 {
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+.card-feature p {
+    font-size: 13px;
+    color: var(--muted);
+    line-height: 1.6;
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 24px;
+}
+
+.service-card {
+    background: var(--white);
+    border: 1px solid var(--pink);
+    padding: 28px;
+    transition: border-color 0.3s;
+}
+
+.service-card:hover {
+    border-color: var(--gold);
+}
+
+.service-card h4 {
+    font-size: 18px;
+    margin-bottom: 4px;
+}
+
+.price {
+    color: var(--gold);
+    font-size: 14px;
+    font-weight: 700;
+    margin-top: 8px;
+    display: block;
+}
+
+.service-card p {
+    font-size: 13px;
+    color: var(--muted);
+    margin-top: 6px;
+}
+
+/* 8. Gallery */
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 16px;
+}
+
+.gallery-item {
+    aspect-ratio: 1/1;
+    overflow: hidden;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.3s ease;
+    cursor: pointer;
+}
+
+.gallery-item:hover {
+    transform: scale(1.03);
+}
+
+.gallery-label {
+    font-family: var(--font-body);
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    color: var(--gold);
+}
+
+/* 9. Forms */
+.form-group {
+    margin-bottom: 16px;
+}
+
+input, textarea, select {
+    width: 100%;
+    padding: 12px 16px;
+    border: 1px solid var(--pink);
+    background: var(--white);
+    font-family: var(--font-body);
+    font-size: 14px;
+    color: var(--dark);
+    margin-bottom: 4px;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+input:focus, textarea:focus, select:focus {
+    border-color: var(--gold);
+}
+
+.error-msg {
+    font-size: 12px;
+    color: #c0392b;
+    display: block;
+    margin-bottom: 12px;
+    min-height: 16px;
+}
+
+.form-success {
+    text-align: center;
+    color: var(--gold);
+    font-family: var(--font-heading);
+    font-size: 18px;
+    margin-top: 16px;
+    display: none;
+}
+
+.contact-info a {
+    color: var(--gold);
+    text-decoration: none;
+}
+
+/* 10. Footer */
+footer {
+    text-align: center;
+    padding: 24px 40px;
+    font-size: 11px;
+    color: #aaa;
+    border-top: 1px solid var(--pink);
+    background: var(--white);
+    letter-spacing: 1px;
+}
+
+/* 11. Media Queries */
+@media (max-width: 768px) {
+    .navbar {
+        padding: 0 20px !important;
+    }
+    
+    .nav-link {
+        margin-left: 0;
+        margin-bottom: 10px;
+    }
+
+    #hero h1 {
+        font-size: 40px;
+    }
+
+    .section {
+        padding: 40px 20px;
+    }
+
+    .services-grid, .gallery-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .card-feature {
+        margin-bottom: 16px;
+    }
+
+    .page-hero {
+        height: 220px;
+    }
+    
+    .page-hero h1 {
+        font-size: 32px;
+    }
+}
+
+/* 12. Discount Highlight */
+.discount-banner {
+    background: var(--pink);
+    color: var(--dark);
+    padding: 12px 20px;
+    text-align: center;
+    font-family: var(--font-body);
+    font-size: 14px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    font-weight: 700;
+}
+
+.discount-badge {
+    background: var(--gold);
+    color: var(--white);
+    padding: 4px 12px;
+    font-size: 11px;
+    border-radius: 20px;
+    margin-left: 8px;
+    vertical-align: middle;
+}
+
+.theme-toggle {
+    background: transparent;
+    border: 1px solid var(--pink);
+    color: var(--gold);
+    padding: 6px 12px;
+    font-size: 11px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-left: 20px;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.theme-toggle:hover {
+    border-color: var(--gold);
+    background: var(--white);
+}
+
+[data-theme="dark"] .theme-toggle {
+    border-color: var(--gold);
+}
+
+.theme-toggle .icon-sun { display: none; }
+.theme-toggle .icon-moon { display: block; }
+[data-theme="dark"] .theme-toggle .icon-sun { display: block; }
+[data-theme="dark"] .theme-toggle .icon-moon { display: none; }
+
+/* 13. Animations */
+@keyframes glowIn {
+    0% { opacity: 0; transform: scale(0.95); filter: blur(10px); }
+    100% { opacity: 1; transform: scale(1); filter: blur(0); }
+}
+
+.glow-text {
+    animation: glowIn 1.5s ease-out forwards;
+    text-shadow: 0 0 15px rgba(242, 196, 206, 0.5);
+}
